@@ -53,6 +53,7 @@ a:hover { text-decoration: underline; }
 }
 .side .en { color: #888; font-size: 14px; margin-bottom: 12px; }
 .side .role { font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 16px; }
+.side h1 + .role { margin-top: 10px; }
 .side ul {
   list-style: none;
   margin: 0;

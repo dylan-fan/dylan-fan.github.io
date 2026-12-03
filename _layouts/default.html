@@ -12,7 +12,7 @@
     {% assign a = site.author %}
     <img src="{{ a.photo | relative_url }}" alt="{{ a.name }}">
     <h1>{{ a.name }}</h1>
-    <div class="en">{{ a.name_en }}</div>
+    {% if a.name_en %}<div class="en">{{ a.name_en }}</div>{% endif %}
     <div class="role">{% for r in a.roles %}{{ r }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</div>
     <ul>
       {% if a.location %}<li><span>📍</span>{{ a.location }}</li>{% endif %}
