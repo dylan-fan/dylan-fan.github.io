@@ -45,10 +45,10 @@ title: 范涛（dylanfan）
 
 - 2024.09 · [CCF 秀湖会议「大小模型协同的边缘智能」](https://bls.ccf.org.cn/posts/calendar/19.html)：FATE-LLM：联邦大模型助力大模型落地
 - 2023.05 · [DataFun 用户隐私与数据安全峰会](https://www.sohu.com/a/677177727_121124371)：FATE-LLM：开源助力联邦大模型建设
-- 2021·11 · [AICon 北京 2021](https://aicon.infoq.cn/2021/beijing/presentation/3710)：联邦学习在金融领域的落地和应用
+- 2022.04 · [A2M 人工智能与机器学习创新峰会](https://a2m.msup.com.cn/course/16142?aid=2699)：FATE：联邦学习技术落地与应用
+- 2021.11 · [AICon 北京 2021](https://aicon.infoq.cn/2021/beijing/presentation/3710)：联邦学习在金融领域的落地和应用
 - 2020.07 · [DataFunCon 2020](https://mp.weixin.qq.com/s/T9HIrsel7-pnOtyAWBSUzA)：FATE：联邦学习技术落地与应用实践
 - 2020.04 · [雷锋网《金融联邦学习公开课》](https://www.leiphone.com/openCourse/view/s/5e996717d75c2)：FATE：联邦学习技术落地与应用实践
-- 2020 · [OpenI 启智开发者大会](https://openi.org.cn/html/2020/openi-o_0309/415.html)：联邦学习关键技术与应用
 - 2019.10 · [CCF TF 第 23 期「AI 联邦学习的最新应用落地」](https://www.ccf.org.cn/Activities/Training/TF/Speakers/TF23/tyjz/2019-10-22/669523.shtml)：FATE：新一代联邦学习技术及应用实战
 - 2019.09 · [LF AI Day 上海站](https://events19.linuxfoundation.cn/events/lf-ai-day-shanghai-2019/program/agenda/)：FATE：新一代联邦学习技术及应用实践
 
