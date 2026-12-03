@@ -2,17 +2,11 @@
 title: 范涛（dylanfan）
 ---
 
-<img src="photo.jpg" alt="范涛" width="150" align="right" />
-
-# 范涛（dylanfan）
-
-**微众银行** 人工智能资深研究员· **香港科技大学** 人工智能博士
-
-邮箱：289765648@qq.com · [Google Scholar](https://scholar.google.com/citations?user=Yinu9owAAAAJ&hl=zh-CN)
-
 ## 关于我
 
-近2年重点从事大模型与 Agent 方向的工作，包括金融场景的 AI Native 应用落地，以及大小模型协同优化研究。曾领导联邦学习产品研发团队，主导工业级联邦学习框架 [FATE](https://github.com/FederatedAI/FATE) 的研发和开源（FATE 已捐赠 Linux 基金会），同时推动联邦学习商业化落地：基于 FATE 打造企业版产品 FATE-Studio 和 FATE-Cloud，并搭建联邦大数据合作网络平台 FDN。
+拥有 10 年+ AI 算法与平台研发经验。近2年重点从事大模型与 Agent 方向的工作，包括金融场景的 AI Native 应用落地，以及大小模型协同优化研究。曾领导联邦学习产品研发团队，主导工业级联邦学习框架 [FATE](https://github.com/FederatedAI/FATE) 的研发和开源（FATE 已捐赠 Linux 基金会），同时推动联邦学习商业化落地：基于 FATE 打造企业版产品 FATE-Studio 和 FATE-Cloud，并搭建联邦大数据合作网络平台 FDN。
+
+在 ACL、EMNLP、COLING、ECAI、ACM CCS、IEEE TKDE、IEEE TIFS、ACM TIST、IEEE Intelligent Systems、JMLR 等会议和期刊上发表学术论文近 30 篇，授权国内和国际专利 100+ 项，参与制定多项联邦学习和金融风控大模型相关的国内国际标准。
 
 ## 研究方向
 
