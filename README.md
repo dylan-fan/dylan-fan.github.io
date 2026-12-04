@@ -1,8 +1,7 @@
 ---
-
-## title: 范涛（dylanfan）
-
+title: 范涛（dylanfan）
 permalink: /
+---
 
 ## 关于我
 
