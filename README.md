@@ -43,7 +43,7 @@ permalink: /
 - **Fan T**, Gu H, Cao X, et al. [Ten Challenging Problems in Federated Foundation Models](https://doi.org/10.1109/TKDE.2025.3555328). *IEEE TKDE*, 2025.
 - Kang Y, **Fan T**, Gu H, et al. [Grounding Foundation Models through Federated Transfer Learning: A General Framework](https://doi.org/10.1145/3742788). *ACM TIST*, 2025.
 - Chen G, Qin Z, Yang M, Zhou Y, **Fan T**, et al. [Unveiling the Vulnerability of Private Fine-Tuning in Split-Based Frameworks for Large Language Models: A Bidirectionally Enhanced Attack](https://doi.org/10.1145/3658644.3690295). *ACM CCS*, 2024.
-- **Fan T**, Kang Y, Ma G, et al. [FATE-LLM: A Industrial Grade Federated Learning Framework for Large Language Models](https://arxiv.org/abs/2310.10049). *arXiv*, 2023.
+- **Fan T**, Kang Y, Ma G, et al. [FATE-LLM: A Industrial Grade Federated Learning Framework for Large Language Models](https://arxiv.org/abs/2310.10049). *IJCAI Symposium on LLMs (LLM@IJCAI'23)*, 2023.
 
 ### 联邦学习
 
