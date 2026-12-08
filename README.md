@@ -6,7 +6,7 @@ permalink: /
 ## 关于我
 
 - 微众银行人工智能资深研究员，香港科技大学人工智能博士，师从[杨强教授](https://scholar.google.com/citations?user=1LxWZLQAAAAJ)。早期在腾讯、百度从事风控与金融大数据算法；加入微众银行后从事联邦学习的产品研发与开源，并通过 FATE-LLM 把联邦学习延伸到大模型。目前聚焦大小模型协同，包括大模型与小模型之间的知识迁移与压缩、多模型路由，以及金融场景的智能体应用。
-- 曾领导微众银行联邦学习产品研发团队，主导全球首个工业级联邦学习框架 [FATE](https://github.com/FederatedAI/FATE) 的研发和开源。FATE 让多家机构在原始数据不出本地的前提下联合建模，2019 年捐赠 Linux 基金会。据北京金融科技产业联盟[《FATE 隐私计算开源框架金融行业技术应用报告》](https://www.bfia.org.cn/sites/home/MsgView.jsp?msgId=28297)调研，银行业基于开源项目研发的隐私计算平台中，75% 基于 FATE。
+- FATE 及其开源社区的联合创始人。曾领导微众银行联邦学习产品研发团队，主导全球首个工业级联邦学习框架 [FATE](https://github.com/FederatedAI/FATE) 的研发和开源。FATE 让多家机构在原始数据不出本地的前提下联合建模，2019 年捐赠 Linux 基金会。据北京金融科技产业联盟[《FATE 隐私计算开源框架金融行业技术应用报告》](https://www.bfia.org.cn/sites/home/MsgView.jsp?msgId=28297)调研，银行业基于开源项目研发的隐私计算平台中，75% 基于 FATE。
 - 围绕大模型与联邦学习，在 ACL、EMNLP、COLING、ECAI、ACM CCS、IEEE TKDE、IEEE TIFS、ACM TIST、IEEE Intelligent Systems、JMLR 等会议和期刊上发表学术论文近 30 篇，总被引 2400+。授权国内和国际专利 100+ 项，参与制定多项联邦学习和金融风控大模型相关的国内国际标准。
 
 ## 近期动态
