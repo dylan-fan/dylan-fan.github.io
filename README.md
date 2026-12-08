@@ -62,6 +62,7 @@ permalink: /
 ## 开源项目
 
 - <a href="https://github.com/FederatedAI/FATE"><img class="logo" src="/assets/img/fate-logo.png" alt="FATE"></a> <a href="https://github.com/FederatedAI/FATE/stargazers"><img src="https://img.shields.io/github/stars/FederatedAI/FATE?style=social" alt="GitHub stars"></a>：全球首个工业级联邦学习开源框架，Linux 基金会项目。工行、农行、中行、银联和三大运营商等 30+ 机构共建，1300+ 企业、500+ 高校参与。已在工行、建行、银联、广发银行等机构落地，覆盖银行、保险、证券的联合风控与联合营销，包括企业信用评估、反洗钱、反欺诈、交叉营销等场景
+- <a href="https://github.com/FederatedAI/FATE-LLM"><strong>FATE-LLM</strong></a> <a href="https://github.com/FederatedAI/FATE-LLM/stargazers"><img src="https://img.shields.io/github/stars/FederatedAI/FATE-LLM?style=social" alt="GitHub stars"></a> <a href="https://arxiv.org/abs/2310.10049"><img src="https://img.shields.io/badge/arXiv-2310.10049-b31b1b.svg" alt="arXiv"></a>：基于 FATE 的联邦大模型框架，支持大模型与小模型的参数高效联邦微调、知识迁移与压缩，并保护数据隐私与模型知识产权；FedMKT、FedCoT 等论文的代码均在其中开源
 - <a href="https://github.com/OpenAgentis/chatdify"><img class="logo" src="/assets/img/chatdify-logo.png" alt="ChatDify"></a> <a href="https://github.com/OpenAgentis/chatdify/stargazers"><img src="https://img.shields.io/github/stars/OpenAgentis/chatdify?style=social" alt="GitHub stars"></a> <a href="https://arxiv.org/abs/2611.01563"><img src="https://img.shields.io/badge/arXiv-2611.01563-b31b1b.svg" alt="arXiv"></a>：从自然语言自动生成可运行 Dify 工作流的多智能体系统
 
 ## 公开分享
